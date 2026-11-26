@@ -151,10 +151,6 @@ The test for heterogeneity, diversity between samples, was not statistically sig
 
 # Discussion and limitations
 
-The aim of this investigation was to establish whether statistics anxiety is associated with academic attainment across universities. Whilst the preliminary analyses of the University of Sussex and Brawijaya University both indicated negative associations of varying degrees, the magnitude of the relationship varied across the wider dataset. The meta-analysis produced a pooled effect size of −0.29, indicating a small to moderate statistically significant negative association. These findings support the initial hypothesis that higher levels of statistics anxiety are associated with lower academic attainment.
-
-Furthermore, the test for heterogeneity was not statistically significant, suggesting that the observed variation in effect sizes between universities is consistent with sampling error. Despite differences in teaching methods, assessment systems and student characteristics, there was insufficient evidence to suggest that the underlying relationship differed between universities. However, several limitations should be considered when interpreting the findings of this investigation.
-
 One of the main limitations was the difference in grading systems across universities. Some universities used numerical grading methods, whilst others used letter-based grading systems. Although Spearman's rank correlation was used to account for these differences, the use of letter-based grades results in a loss of information compared with numerical grades. Students with different levels of attainment may be awarded the same letter grade and therefore assigned the same rank. This could affect the strength of the observed correlation, particularly when comparing universities with a limited number of grade categories to those using continuous numerical grading systems.
 
 Selection bias may also have been introduced during the data cleaning process. Some universities reported students achieving grades of 0%, which were filtered out. These grades may have been recorded for multiple reasons, such as students genuinely achieving zero or failing to submit an assessment. By excluding these grades, students with particularly low attainment may be underrepresented in the analysis. Additional selection bias may have been introduced by excluding respondents who failed the attention checks or did not fully complete the anxiety questionnaires, as these students may differ systematically from those who were retained.
@@ -169,7 +165,14 @@ The analysis did not account for additional variables that may influence both st
 
 A further limitation arises from the assumptions made during the meta-analysis. The individual survey groups were treated as independent studies, despite some universities contributing multiple survey groups. Students from the same university may share similar educational experiences, potentially challenging the assumption of independence. Furthermore, converting Spearman's rank correlation coefficients into Cohen's d and estimating standard errors from the transformed confidence intervals introduced additional approximations into the analysis.
 
-Finally, whilst the research question investigates the effect of statistics anxiety on attainment, the observational nature of the SMARVUS dataset means that a causal relationship cannot be established. Although higher levels of statistics anxiety may negatively influence academic performance, previous experiences of poor academic performance may also contribute to increased anxiety. Therefore, the findings should be interpreted in terms of association rather tvhan causation.
+Finally, whilst the research question investigates the effect of statistical anxiety on attainment, the observational nature of the SMARVUS dataset means that a causal relationship cannot be established. Although higher levels of statistics anxiety may negatively influence academic performance, previous experiences of poor academic performance may also contribute to increased anxiety. Therefore, the findings should be interpreted in terms of association rather than causation.
+
+## Conclusion
+
+The aim of this investigation was to establish whether statistics anxiety is associated with academic attainment across universities. Whilst the preliminary analyses of the University of Sussex and Brawijaya University both indicated negative associations of varying degrees, the magnitude of the relationship varied across the wider dataset. The meta-analysis produced a pooled effect size of −0.29, indicating a small to moderate statistically significant negative association. These findings support the initial hypothesis that higher levels of statistics anxiety are associated with lower academic attainment.
+
+Furthermore, the test for heterogeneity was not statistically significant, suggesting that the observed variation in effect sizes between universities is consistent with sampling error. Despite differences in teaching methods, assessment systems and student characteristics, there was insufficient evidence to suggest that the underlying relationship differed between universities. However, several limitations should be considered when interpreting the findings of this investigation.
+
 
 # Appendix - References
 
