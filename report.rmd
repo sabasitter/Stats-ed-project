@@ -173,11 +173,16 @@ Finally, whilst the research question investigates the effect of statistics anxi
 
 # Appendix - References
 
-$^{1}$ Data from an International MultiCentre Study of Statistics and Mathematics Anxieties and Related Variables in University Students (the SMARVUS Dataset). Journal of Open Psychology Data, 11: 8, pp. 1–25. DOI: https://doi.org/10.5334/jopd.80
+$^{1}$ @misc{Et al_2023, title={Data from an international multi-centre study of statistics and mathematics anxieties and related variables in university students (the SMARVUS dataset) | Journal of Open Psychology Data}, url={https://openpsychologydata.metajnl.com/articles/10.5334/jopd.80}, journal={Data from an International Multi-Centre Study of Statistics and Mathematics Anxieties and Related Variables in University Students}, author={Et al, Terry}, year={2023}, month={May}} 
 
-$^2$ https://www.datanovia.com/learn/biostatistics/correlation/correlation-test-in-r
+$^2$ @misc{Datanovia_2026, title={Correlation test in R: Pearson, Spearman & Kendall (rstatix) – Datanovia}, url={https://www.datanovia.com/learn/biostatistics/correlation/correlation-test-in-r}, journal={Correlation test in R}, author={Datanovia}, year={2026}, month={Jun}} 
 
-$^3$ https://www.vanderbilt.edu/data/2026/02/23/the-value-of-effect-sizes/
+$^3$ @misc{Corser_2026, title={The value of effect sizes | data | vanderbilt university}, url={https://www.vanderbilt.edu/data/2026/02/23/the-value-of-effect-sizes/}, journal={The Value of Effect Sizes}, author={Corser, Ryan}, year={2026}, month={Feb}} 
 
 $^4$ https://analisisdedatospsicologia.com/en/blog/heterogeneidad-metaanalisis-i2
+
+# Appendix - Code
+
+```{r print-code, echo=TRUE, eval=FALSE, code=readLines("code.R")}
+```
 
