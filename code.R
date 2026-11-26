@@ -483,30 +483,3 @@ meta_forest_letter <- function() {
          xlab = "Cohen's d",
          header = "University")
 }
-
-## Create table of coefficients for the report -------------------------
-
-effect_size_table <- meta_data |>
-  select(university, n, rho, d, low, high) |>
-  arrange(d) |>
-  gt() |>
-  cols_label(
-    university = "University",
-    n = "Sample Size",
-    rho = "Spearman's Rho",
-    d = "Cohen's d",
-    low = "Lower CI",
-    high = "Upper CI"
-  ) |>
-  tab_spanner(
-    label = "95% Confidence Interval",
-    columns = c(low, high)
-  ) |>
-  fmt_number(
-    columns = c(rho, d, low, high),
-    decimals = 3
-  )
-
-effect_size_table
-
-gtsave(effect_size_table, "effect_size_table.png")
