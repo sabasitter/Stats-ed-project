@@ -89,7 +89,9 @@ sussex_scatterplot
 
 Figure 2 shows a slight negative correlation between STARS Score and attainment, suggesting that respondents with higher levels of statistical anxiety tend to perform worse. Spearman's correlation coefficient, a measure of the strength and direction of the relationship, was calculated to be -0.17, with a 95% confidence interval of [-0.27, -0.06]. This suggests a statistical significance. 
 
-The correlation coefficient was then converted into Cohen's d to obtain a standardised effect size to allow for comparison of effect sizes across universities and their subsequent pooling through a meta-analysis. The Cohen's d measure calculated to be -0.35, indicates a small to moderate effect size$^{3}$, suggesting that higher levels of statistics anxiety are associated with lower academic attainment at the University of Sussex. 
+The correlation coefficient was then converted into Cohen's d to obtain a standardised effect size to allow for comparison of effect sizes across universities and their subsequent pooling through a meta-analysis. This was done using the $r_to_d$ function in R.
+
+The Cohen's d measure calculated to be -0.35, indicates a small to moderate effect size$^{3}$, suggesting that higher levels of statistics anxiety are associated with lower academic attainment at the University of Sussex. 
 
 ## Preliminary analysis continued: Brawijaya University
 
@@ -174,17 +176,18 @@ The aim of this investigation was to establish whether statistics anxiety is ass
 Furthermore, the test for heterogeneity was not statistically significant, suggesting that the observed variation in effect sizes between universities is consistent with sampling error. Despite differences in teaching methods, assessment systems and student characteristics, there was insufficient evidence to suggest that the underlying relationship differed between universities. However, several limitations should be considered when interpreting the findings of this investigation.
 
 
-# Appendix - References
+# Appendix 
+## References
 
-$^{1}$ @misc{Et al_2023, title={Data from an international multi-centre study of statistics and mathematics anxieties and related variables in university students (the SMARVUS dataset) | Journal of Open Psychology Data}, url={https://openpsychologydata.metajnl.com/articles/10.5334/jopd.80}, journal={Data from an International Multi-Centre Study of Statistics and Mathematics Anxieties and Related Variables in University Students}, author={Et al, Terry}, year={2023}, month={May}} 
+$^1$ Terry, E. et al. (2023) 'Data from an international multi-centre study of statistics and mathematics anxieties and related variables in university students (the SMARVUS dataset)', Journal of Open Psychology Data. Available at: https://openpsychologydata.metajnl.com/articles/10.5334/jopd.80 (Accessed: 26 November 2026)
 
-$^2$ @misc{Datanovia_2026, title={Correlation test in R: Pearson, Spearman & Kendall (rstatix) – Datanovia}, url={https://www.datanovia.com/learn/biostatistics/correlation/correlation-test-in-r}, journal={Correlation test in R}, author={Datanovia}, year={2026}, month={Jun}} 
+$^2$ Schober, P., Boer, C. and Schwarte, L.A. (2018) 'Correlation Coefficients: Appropriate Use and Interpretation', Anesthesia & Analgesia, 126(5), pp. 1763–1768. Available at: https://journals.lww.com/anesthesia-analgesia/Fulltext/2018/05000/Correlation_Coefficients__Appropriate_Use_and.28.aspx (Accessed: 26 November 2026)
 
-$^3$ @misc{Corser_2026, title={The value of effect sizes | data | vanderbilt university}, url={https://www.vanderbilt.edu/data/2026/02/23/the-value-of-effect-sizes/}, journal={The Value of Effect Sizes}, author={Corser, Ryan}, year={2026}, month={Feb}} 
+$^3$ Sullivan, G.M. and Feinn, R. (2012) 'Using Effect Size—or Why the P Value Is Not Enough', Journal of Graduate Medical Education, 4(3), pp. 279–282. Available at: https://doi.org/10.4300/JGME-D-12-00156.1 (Accessed: 26 November 2026)
 
-$^4$ https://analisisdedatospsicologia.com/en/blog/heterogeneidad-metaanalisis-i2
+$^4$ Higgins, J.P.T. and Thompson, S.G. (2002) 'Quantifying heterogeneity in a meta-analysis', Statistics in Medicine, 21(11), pp. 1539–1558. Available at: https://doi.org/10.1002/sim.1186 (Accessed: 26 November 2026)
 
-# Appendix - Code
+## Code
 
 ```{r print-code, echo=TRUE, eval=FALSE, code=readLines("code.R")}
 ```
