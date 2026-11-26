@@ -464,6 +464,26 @@ meta_forest <- function() {
          header = "University")
 }
 
+
+# meta analysis for letter grades -------------------------------------
+
+meta_data_letter <- map_dfr(unique(smarvus_cont$grade_type["Letter (A-F)"]), 
+                           cor_func()) |>
+  mutate(se = (high - low) / 3.92)
+
+
+meta_result_letter <- metafor::rma(
+  d, sei = se,
+  slab = university,
+  data = meta_data_letter
+)
+
+meta_forest_letter <- function() {
+  forest(meta_result_letter,
+         xlab = "Cohen's d",
+         header = "University")
+}
+
 ## Create table of coefficients for the report -------------------------
 
 effect_size_table <- meta_data |>
